@@ -1,0 +1,11 @@
+﻿Predictor,b,HC3 robust SE,95% CI,p
+Panel A. OLS estimates,,,,
+Constant (Baseline Period),.368,.020,"[.330, .407]",< .001
+First Reform Period,−.193,.031,"[−.254, −.132]",< .001
+Second Reform Period,−.107,.042,"[−.189, −.025]",.011
+Panel B. Direct period comparison,,,,
+First Reform − Second Reform,−.086,.044,"[−.173, .001]",.052
+Model statistics,,,,
+Observations,"3,909",,,
+R²,.010,,,
+Adjusted R²,.009,,,

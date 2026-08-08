@@ -1,0 +1,19 @@
+﻿frame,period,frame_prevalence_percent,mean_vader_compound
+Crime and Social Risk,Baseline,8.423326133909287,-0.32590384615384616
+Crime and Social Risk,First reform,23.17655078391275,-0.6567532352941177
+Crime and Social Risk,Second reform,17.966101694915253,-0.8258811320754718
+Research Risk and Foreign Influence,Baseline,25.26997840172786,0.3916538461538462
+Research Risk and Foreign Influence,First reform,11.65644171779141,0.4581508771929825
+Research Risk and Foreign Influence,Second reform,29.322033898305083,0.2567554913294798
+Geopolitics and UK-China Relations,Baseline,32.82937365010799,0.41869144736842107
+Geopolitics and UK-China Relations,First reform,25.357873210633947,0.5566118279569893
+Geopolitics and UK-China Relations,Second reform,43.559322033898304,0.5011867704280156
+Economic Contribution and University Dependence,Baseline,34.98920086393088,0.4405668209876543
+Economic Contribution and University Dependence,First reform,16.496250852079072,0.6248450413223141
+Economic Contribution and University Dependence,Second reform,42.88135593220339,0.5326478260869565
+Student Welfare and Everyday Experience,Baseline,20.518358531317496,0.4112626315789474
+Student Welfare and Everyday Experience,First reform,16.973415132924334,0.2276305220883534
+Student Welfare and Everyday Experience,Second reform,22.203389830508474,-0.0002007633587786352
+Migration and Visa Policy,Baseline,14.416846652267818,0.5627917602996255
+Migration and Visa Policy,First reform,17.586912065439673,0.5637383720930232
+Migration and Visa Policy,Second reform,13.389830508474576,0.627146835443038

@@ -1,0 +1,7 @@
+﻿Frame,Human positive support,LLM positive count,Precision,Recall,F1,Accuracy,Cohen's kappa
+Economic Contribution and University Dependence,31,31,0.903,0.903,0.903,0.94,0.86
+Migration and Visa Policy,12,15,0.8,1.0,0.889,0.97,0.872
+Research Risk and Foreign Influence,17,17,0.941,0.941,0.941,0.98,0.929
+Geopolitics and UK-China Relations,33,31,0.645,0.606,0.625,0.76,0.449
+Crime and Social Risk,17,16,0.875,0.824,0.848,0.95,0.819
+Student Welfare and Everyday Experience,20,20,0.75,0.75,0.75,0.9,0.688

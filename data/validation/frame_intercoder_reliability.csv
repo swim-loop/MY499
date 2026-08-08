@@ -1,0 +1,7 @@
+﻿frame,coder1_positive,coder2_positive,both_positive,both_negative,raw_agreement,cohen_kappa,disagreements
+economic_frame,35,31,23,57,0.8,0.5485327313769751,20
+migration_frame,16,12,6,78,0.84,0.3377483443708609,16
+research_risk_frame,20,17,14,77,0.91,0.7019867549668874,9
+geopolitics_frame,39,33,24,52,0.76,0.4811932555123216,24
+crime_frame,20,17,14,77,0.91,0.7019867549668874,9
+welfare_frame,19,20,9,70,0.79,0.3312101910828025,21

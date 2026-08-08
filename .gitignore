@@ -1,0 +1,15 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+Thumbs.db
+logs/
+temp/
+cache/
+outputs/raw_api_responses/
+*.rtf
+*.RTF
+raw/
+
+data/private/

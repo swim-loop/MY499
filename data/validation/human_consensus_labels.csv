@@ -1,0 +1,101 @@
+﻿article_id,had_disagreement,adjudication_status,adjudication_rationale,unresolved_flag,human_economic_frame,human_migration_frame,human_research_risk_frame,human_geopolitics_frame,human_crime_frame,human_welfare_frame
+MY499_03316,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,1,0
+MY499_02365,False,auto_agreement,,False,1,0,0,1,0,0
+MY499_01448,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,1,0,1,1,0,0
+MY499_01768,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,1,0,0
+MY499_00749,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,1,0,1
+MY499_03511,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,0,0
+MY499_02489,False,auto_agreement,,False,0,0,0,0,1,0
+MY499_03846,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,0,0
+MY499_01553,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,1,0,1,1,0,0
+MY499_00329,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,1,0,0,0,0,1
+MY499_00711,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,0,0
+MY499_01519,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,1,0,0
+MY499_00011,False,auto_agreement,,False,1,0,1,1,0,0
+MY499_00323,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,1,0,0,1
+MY499_02947,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,1,0,0,0,0
+MY499_00038,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,1,0,0,0,0,1
+MY499_01870,False,auto_agreement,,False,0,0,0,0,0,0
+MY499_03534,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,1,0,0
+MY499_01167,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,0,0
+MY499_02331,False,auto_agreement,,False,0,0,0,0,0,0
+MY499_02274,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,0,0
+MY499_01179,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,1,1,0,0,0,0
+MY499_01703,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,1,1,0,0,0,0
+MY499_01710,False,auto_agreement,,False,0,1,0,0,0,0
+MY499_03835,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,0,1
+MY499_00450,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,0,1
+MY499_02164,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,1,0
+MY499_00626,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,1,0,0
+MY499_00488,False,auto_agreement,,False,0,0,0,0,0,0
+MY499_01173,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,1,1
+MY499_03294,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,1,0,0,0,0,0
+MY499_01578,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,1,0,1,1,0,0
+MY499_03342,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,1,1,1,0,0,0
+MY499_03254,False,auto_agreement,,False,0,0,0,0,1,0
+MY499_00997,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,0,0
+MY499_01661,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,1,1,0,0
+MY499_00479,False,auto_agreement,,False,0,0,0,0,0,0
+MY499_01311,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,1,0
+MY499_03683,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,1,0,0
+MY499_02834,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,1,0,1,1,0,1
+MY499_02056,False,auto_agreement,,False,1,1,0,0,0,0
+MY499_03749,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,1,1,0,1,0,0
+MY499_01151,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,0,0
+MY499_01944,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,0,0
+MY499_02049,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,1,0,0,1,0,0
+MY499_01054,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,1,0,0,0,0,0
+MY499_02655,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,1,0,0,0,0,0
+MY499_02661,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,1,0
+MY499_02175,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,1,1,1,1,0,1
+MY499_02606,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,1,1
+MY499_03037,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,0,0
+MY499_01851,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,1,0,1,1,0,1
+MY499_01385,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,1,1,1,1,0,0
+MY499_02686,False,auto_agreement,,False,1,0,0,0,0,0
+MY499_01562,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,0,0
+MY499_02737,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,1,0,0,0,0
+MY499_03039,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,0,0
+MY499_03244,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,1,0,0
+MY499_03564,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,1,0,1,1,0,0
+MY499_01816,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,0,0
+MY499_03457,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,1,1,0,0
+MY499_01115,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,1,0,0
+MY499_03639,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,0,1
+MY499_00274,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,1,0
+MY499_01776,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,1,0,0,0,0,0
+MY499_02784,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,0,0
+MY499_00270,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,1,0,0,0,0,1
+MY499_01296,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,0,0
+MY499_02593,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,0,1
+MY499_03487,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,1,0,1
+MY499_01310,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,1,0,0,1,0,1
+MY499_02351,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,1,1,0,0
+MY499_01612,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,0,0
+MY499_03198,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,1,0
+MY499_03110,False,auto_agreement,,False,0,0,0,1,0,0
+MY499_01867,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,0,1
+MY499_02260,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,1,0,0,1,0,0
+MY499_01506,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,0,0
+MY499_02429,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,1,0
+MY499_00603,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,1,0,0,0,0,0
+MY499_00589,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,1,0,1,1,1,0
+MY499_00823,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,1,1,0,0
+MY499_01325,False,auto_agreement,,False,0,0,0,0,0,0
+MY499_01344,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,0,0
+MY499_02193,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,1,0
+MY499_00581,False,auto_agreement,,False,0,0,0,0,0,0
+MY499_00110,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,1,0
+MY499_03813,False,auto_agreement,,False,1,1,0,0,0,0
+MY499_03777,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,1,1,0,0,0,0
+MY499_03792,False,auto_agreement,,False,0,0,0,0,0,1
+MY499_01246,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,0,0
+MY499_03430,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,1,0,0
+MY499_01620,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,1,1,0,0
+MY499_02021,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,1,0
+MY499_02305,False,auto_agreement,,False,1,0,0,0,0,0
+MY499_02960,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,1,0,0
+MY499_02261,False,auto_agreement,,False,0,0,0,0,0,1
+MY499_02602,False,auto_agreement,,False,0,0,0,0,1,0
+MY499_01962,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,1,0,0
+MY499_00294,True,adjudicated,Resolved by adopting coder2 label for coder1-coder2 disagreement.,False,0,0,0,0,1,1

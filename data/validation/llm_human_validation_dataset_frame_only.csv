@@ -1,0 +1,101 @@
+﻿article_id,row_index,headline,period,date,publication_type,llm_economic,llm_migration,llm_research_risk,llm_geopolitics,llm_crime,llm_welfare,stratum,sampling_seed,sampling_order,had_disagreement,adjudication_status,human_economic_frame,human_migration_frame,human_research_risk_frame,human_geopolitics_frame,human_crime_frame,human_welfare_frame
+MY499_01115,1114,Diagnosis? Invest in medical tech marvel,Baseline,2023-03-12,Newspaper,0,0,0,0,0,0,Baseline,20260721,1,True,adjudicated,0,0,0,1,0,0
+MY499_00479,478,Joins BBC News - 00:10 AM GMT,Baseline,2022-01-13,Transcript,0,0,0,0,0,0,Baseline,20260721,2,False,auto_agreement,0,0,0,0,0,0
+MY499_00011,10,Academic Decoupling; Partnerships between British universities and Chinese companies may be putting national security at risk. New rules of engagement with China are needed,Baseline,2021-02-08,Newspaper,1,0,1,1,0,0,Baseline,20260721,3,False,auto_agreement,1,0,1,1,0,0
+MY499_01173,1172,Police warn Chinese students at Lancaster University about scams after ‘virtual kidnaps’ for money and telephone fraud,Baseline,2022-12-20,Newspaper,0,0,0,0,1,1,Baseline,20260721,4,True,adjudicated,0,0,0,0,1,1
+MY499_00488,487,Joins BBC News - 01:00 AM GMT,Baseline,2022-01-13,Transcript,0,0,0,0,0,0,Baseline,20260721,5,False,auto_agreement,0,0,0,0,0,0
+MY499_01776,1775,Empiric Student Property trades on a 23% discount as it looks upmarket,Baseline,2024-03-14,Magazine,1,0,0,0,0,0,Baseline,20260721,6,True,adjudicated,1,0,0,0,0,0
+MY499_01661,1660,Students at British university outpost pledge China loyalty,Baseline,2023-11-30,Newspaper,0,0,1,1,0,0,Baseline,20260721,7,True,adjudicated,0,0,1,1,0,0
+MY499_01385,1384,"MP Says UK University Reliance On China Is Not ""Ideal"" In Volatile Geopolitical Landscape",Baseline,2023-07-25,Web Publication,1,1,1,1,0,0,Baseline,20260721,8,True,adjudicated,1,1,1,1,0,0
+MY499_01344,1343,Joins BBC News - 02:15 AM GMT,Baseline,2023-06-03,Transcript,0,0,0,0,0,0,Baseline,20260721,9,True,adjudicated,0,0,0,0,0,0
+MY499_01816,1815,The development of aesthetic experience through virtual and augmented reality,Baseline,2024-02-21,Magazine,0,0,0,0,0,0,Baseline,20260721,10,True,adjudicated,0,0,0,0,0,0
+MY499_00581,580,Newsday - 11:00 PM GMT,Baseline,2022-01-12,Transcript,0,0,0,0,0,0,Baseline,20260721,11,False,auto_agreement,0,0,0,0,0,0
+MY499_01246,1245,BBC News - 02:15 AM GMT,Baseline,2023-06-03,Transcript,0,0,0,0,0,0,Baseline,20260721,12,True,adjudicated,0,0,0,0,0,0
+MY499_00038,37,BBC Radio 5 Live - 11:25 AM GMT,Baseline,2021-01-27,Transcript,1,0,0,0,0,1,Baseline,20260721,13,True,adjudicated,1,0,0,0,0,1
+MY499_00270,269,Empiric Student Property sees rentals rise even with lockdown learning,Baseline,2021-06-07,Web Publication,1,0,0,0,0,1,Baseline,20260721,14,True,adjudicated,1,0,0,0,0,1
+MY499_01179,1178,Reliance on China puts universities 'out of balance',Baseline,2023-01-08,Newspaper,1,1,0,0,0,0,Baseline,20260721,15,True,adjudicated,1,1,0,0,0,0
+MY499_01167,1166,"No foreign aid should be sent to China, says development minister",Baseline,2023-02-12,Newspaper; Web Publication,0,0,0,0,0,0,Baseline,20260721,16,True,adjudicated,0,0,0,0,0,0
+MY499_01578,1577,Government urged to give clearer guidance to UK universities on China engagement,Baseline,2023-09-12,Newspaper; Web Publication,1,0,1,1,0,0,Baseline,20260721,17,True,adjudicated,1,0,1,1,0,0
+MY499_00997,996,North London townhouses? Liz Truss’s critics can’t afford them,Baseline,2022-10-09,Newspaper,0,0,0,0,0,0,Baseline,20260721,18,True,adjudicated,0,0,0,0,0,0
+MY499_01325,1324,Joins BBC News - 00:20 AM GMT,Baseline,2023-06-08,Transcript,0,0,0,0,0,0,Baseline,20260721,19,False,auto_agreement,0,0,0,0,0,0
+MY499_00450,449,EasyTransfer announces partnership with Tencent Financial Technology,Baseline,2021-10-28,Newswire,0,0,0,0,0,0,Baseline,20260721,20,True,adjudicated,0,0,0,0,0,1
+MY499_01703,1702,Visa policy scandal that lets poorest migrants stay in the UK,Baseline,2024-01-01,Newspaper; Web Publication,1,1,0,0,0,0,Baseline,20260721,21,True,adjudicated,1,1,0,0,0,0
+MY499_00749,748,Impact With Yalda Hakim - 1:25 PM GMT,Baseline,2022-03-04,Transcript,0,0,0,0,0,1,Baseline,20260721,22,True,adjudicated,0,0,0,1,0,1
+MY499_01448,1447,Universities 'too reliant' on fees from Chinese students,Baseline,2023-05-18,Newspaper,1,0,1,1,0,0,Baseline,20260721,23,True,adjudicated,1,0,1,1,0,0
+MY499_01620,1619,New China partnership for university despite UK spy chiefs' warning,Baseline,2023-10-26,Newspaper,0,0,1,1,0,0,Baseline,20260721,24,True,adjudicated,0,0,1,1,0,0
+MY499_00603,602,MailOnline,Baseline,2022-02-17,Web Publication,1,0,0,0,0,0,Baseline,20260721,25,True,adjudicated,1,0,0,0,0,0
+MY499_01710,1709,"Without more immigration, we will fail to build a future-focused Britain",Baseline,2023-11-08,Web Publication,0,1,0,0,0,0,Baseline,20260721,26,False,auto_agreement,0,1,0,0,0,0
+MY499_01506,1505,BBC Radio 4 - 00:30 AM GMT,Baseline,2023-12-02,Transcript,0,0,0,0,0,0,Baseline,20260721,27,True,adjudicated,0,0,0,0,0,0
+MY499_00294,293,House of Commons - 4:42 PM GMT,Baseline,2021-07-12,Transcript,0,0,0,0,1,1,Baseline,20260721,28,True,adjudicated,0,0,0,0,1,1
+MY499_01151,1150,Joins BBC News - 11:40 PM GMT,Baseline,2023-04-19,Transcript,0,0,0,0,0,0,Baseline,20260721,29,True,adjudicated,0,0,0,0,0,0
+MY499_00626,625,Why the United States dominates the Nobels,Baseline,2021-10-12,Newswire,0,0,0,0,0,0,Baseline,20260721,30,True,adjudicated,0,0,0,1,0,0
+MY499_01768,1767,"Consul General Zhang Meifang wishes New Year s greetings to the overseas Chinese, overseas students and personnel of Chinese-funded institutions in Northern Ireland in the UK!",Baseline,2024-02-14,Newswire,0,0,0,1,0,0,Baseline,20260721,31,True,adjudicated,0,0,0,1,0,0
+MY499_01612,1611,Joins BBC News - 03:20 AM GMT,Baseline,2023-11-06,Transcript,0,0,0,0,0,0,Baseline,20260721,32,True,adjudicated,0,0,0,0,0,0
+MY499_01519,1518,BBC Radio 5 Live - 07:40 AM GMT,Baseline,2023-11-25,Transcript,0,0,0,0,0,0,Baseline,20260721,33,True,adjudicated,0,0,0,1,0,0
+MY499_00589,588,"Obsessed with our own history, we've become oblivious to modern genocide",Baseline,2022-02-21,Newspaper; Web Publication,1,0,1,1,0,0,Baseline,20260721,34,True,adjudicated,1,0,1,1,1,0
+MY499_01310,1309,"Hong Kong moving beyond pandemic and protests, says v-c",Baseline,2023-07-02,Magazine,1,0,0,1,0,1,Baseline,20260721,35,True,adjudicated,1,0,0,1,0,1
+MY499_00711,710,Flying your Union Jack should be celebrated not scorned! AN AMERICAN WRITES...,Baseline,2022-05-24,Newspaper; Web Publication,0,0,0,0,0,0,Baseline,20260721,36,True,adjudicated,0,0,0,0,0,0
+MY499_00323,322,Our universities are rotting from the inside out; Cambridge VC Stephen Toope embodied all that is wrong with our higher education institutions,Baseline,2021-09-22,Newspaper,1,0,1,1,0,1,Baseline,20260721,37,True,adjudicated,0,0,1,0,0,1
+MY499_01311,1310,Hong Kong protesters allegedly attacked by Chinese activists in Southampton,Baseline,2023-06-12,Newspaper,0,0,0,0,1,0,Baseline,20260721,38,True,adjudicated,0,0,0,0,1,0
+MY499_01296,1295,Engagement and Cooperation Key to China-UK Relations,Baseline,2023-07-01,Magazine,0,0,0,1,0,0,Baseline,20260721,39,True,adjudicated,0,0,0,0,0,0
+MY499_00110,109,Money laundering fears as universities accept £52m in cash,Baseline,2021-02-22,Newspaper,1,0,0,0,1,0,Baseline,20260721,40,True,adjudicated,0,0,0,0,1,0
+MY499_00274,273,Fraud Squad NHS - 10:35 AM GMT,Baseline,2021-05-18,Transcript,0,0,0,0,1,0,Baseline,20260721,41,True,adjudicated,0,0,0,0,1,0
+MY499_00823,822,"UK universities are 'soft underbelly' for Chinese intelligence, says Australian politician",Baseline,2022-03-11,Newspaper; Web Publication,0,0,1,1,0,1,Baseline,20260721,42,True,adjudicated,0,0,1,1,0,0
+MY499_01054,1053,"University bosses call for tuition fees to be raised by up to 40% to £13,000-a-year as they warn they are forced to accept more foreign students paying £24,000 to plug funding gap",Baseline,2022-08-21,Web Publication,1,0,0,0,0,0,Baseline,20260721,43,True,adjudicated,1,0,0,0,0,0
+MY499_01562,1561,Diversity in the classroom,Baseline,2023-10-01,Newspaper,0,0,0,0,0,0,Baseline,20260721,44,True,adjudicated,0,0,0,0,0,0
+MY499_01851,1850,"Young Reporter, From China to Shrewsbury: Life as a Student Abroad, Max W, Shrewsbury",Baseline,2024-01-31,Newspaper,0,1,0,0,0,1,Baseline,20260721,45,True,adjudicated,1,0,1,1,0,1
+MY499_01553,1552,Chinese Whispers; Britain is a priority target for Beijing's spies and influencers. This secret offensive must be countered with a register of those operating on behalf of foreign powers,Baseline,2023-09-12,Newspaper,1,0,1,1,0,0,Baseline,20260721,46,True,adjudicated,1,0,1,1,0,0
+MY499_00329,328,Queen's University planning to charter two flights for Chinese students,Baseline,2021-09-01,Newspaper; Web Publication,1,0,0,0,0,1,Baseline,20260721,47,True,adjudicated,1,0,0,0,0,1
+MY499_03316,3315,Victims of Chinese student who raped 10 women tell of being 'haunted' by attack,FirstReform,2025-06-19,Web Publication,0,0,0,0,1,0,FirstReform,20260721,1,True,adjudicated,0,0,0,0,1,0
+MY499_01870,1869,BBC News - 11:00 AM GMT,FirstReform,2024-04-26,Transcript,0,0,0,1,0,0,FirstReform,20260721,2,False,auto_agreement,0,0,0,0,0,0
+MY499_02947,2946,Joins BBC News - 01:00 AM GMT,FirstReform,2025-06-11,Transcript,0,1,0,1,0,0,FirstReform,20260721,3,True,adjudicated,0,1,0,0,0,0
+MY499_03039,3038,Joins BBC News - 03:05 AM GMT,FirstReform,2025-06-12,Transcript,0,0,0,0,0,0,FirstReform,20260721,4,True,adjudicated,0,0,0,0,0,0
+MY499_02686,2685,Universities face funding cuts after foreign students stay away,FirstReform,2025-04-07,Newspaper,1,0,0,0,0,1,FirstReform,20260721,5,False,auto_agreement,1,0,0,0,0,0
+MY499_02351,2350,Minister defends Reeves' China trip after warrants issued for UK-based activists,FirstReform,2025-01-07,Web Publication,0,0,1,1,0,0,FirstReform,20260721,6,True,adjudicated,0,0,1,1,0,0
+MY499_02593,2592,Joins BBC News - 03:17 AM GMT,FirstReform,2025-04-02,Transcript,0,0,0,0,1,1,FirstReform,20260721,7,True,adjudicated,0,0,0,0,0,1
+MY499_02305,2304,"Empiric plots fundraise for ""attractive investment opportunities""",FirstReform,2024-10-16,Web Publication,1,0,0,0,0,1,FirstReform,20260721,8,False,auto_agreement,1,0,0,0,0,0
+MY499_02602,2601,Joins BBC News - 03:56 AM GMT,FirstReform,2025-03-06,Transcript,0,0,0,0,1,0,FirstReform,20260721,9,False,auto_agreement,0,0,0,0,1,0
+MY499_03254,3253,Moment serial rapist PhD student Zhenhao Zou arrested then makes casual request,FirstReform,2025-06-19,Newspaper; Web Publication,0,0,0,0,1,0,FirstReform,20260721,10,False,auto_agreement,0,0,0,0,1,0
+MY499_02056,2055,Select Committees - 08:51 AM GMT,FirstReform,2024-05-15,Transcript,1,1,0,0,0,0,FirstReform,20260721,11,False,auto_agreement,1,1,0,0,0,0
+MY499_01962,1961,Breakfast - 08:07 AM GMT,FirstReform,2024-04-15,Transcript,0,0,0,0,0,0,FirstReform,20260721,12,True,adjudicated,0,0,0,1,0,0
+MY499_02655,2654,Six Nations Greatest Moments - 11:50 PM GMT,FirstReform,2025-03-19,Transcript,1,0,0,0,0,0,FirstReform,20260721,13,True,adjudicated,1,0,0,0,0,0
+MY499_02164,2163,House of Lords - 6:00 PM GMT,FirstReform,2024-07-25,Transcript,0,0,0,1,0,0,FirstReform,20260721,14,True,adjudicated,0,0,0,0,1,0
+MY499_02274,2273,China Daily praises Shenyang Ligong University for its remarkable international education achievements,FirstReform,2024-11-14,Newswire,0,0,0,0,0,0,FirstReform,20260721,15,True,adjudicated,0,0,0,0,0,0
+MY499_02737,2736,China vows 'forceful measures' after accusing US of violating tariffs truce,FirstReform,2025-06-02,Web Publication,0,1,0,1,0,0,FirstReform,20260721,16,True,adjudicated,0,1,0,0,0,0
+MY499_02260,2259,BBC Radio 5 Live - 2:35 PM GMT,FirstReform,2024-11-05,Transcript,1,0,0,1,0,0,FirstReform,20260721,17,True,adjudicated,1,0,0,1,0,0
+MY499_03244,3243,Joins BBC News - 04:41 AM GMT,FirstReform,2025-06-12,Transcript,0,0,0,0,0,0,FirstReform,20260721,18,True,adjudicated,0,0,0,1,0,0
+MY499_02606,2605,Joins BBC News - 03:57 AM GMT,FirstReform,2025-03-06,Transcript,0,0,0,0,1,0,FirstReform,20260721,19,True,adjudicated,0,0,0,0,1,1
+MY499_03037,3036,Joins BBC News - 03:05 AM GMT,FirstReform,2025-06-12,Transcript,0,0,0,0,0,0,FirstReform,20260721,20,True,adjudicated,0,0,0,0,0,0
+MY499_03198,3197,"Facing disgrace back in China, the brilliant student who stalked top Scots professor for over eight months",FirstReform,2025-06-22,Newspaper,0,1,0,0,1,1,FirstReform,20260721,21,True,adjudicated,0,0,0,0,1,0
+MY499_02834,2833,Rubio wants to 'aggressively' revoke Chinese student visas. Trump officials won't say how they're vetting them,FirstReform,2025-05-29,Web Publication,1,1,1,1,0,1,FirstReform,20260721,22,True,adjudicated,1,0,1,1,0,1
+MY499_02175,2174,Inside Britain's Chinese student boom; Universities are reliant on a growing cohort. What does it mean on and off campus? By Georgina Quach,FirstReform,2024-05-18,Newspaper,1,1,1,1,0,1,FirstReform,20260721,23,True,adjudicated,1,1,1,1,0,1
+MY499_02049,2048,Eastern Eye UK,FirstReform,2024-05-17,Newspaper,1,0,0,1,0,0,FirstReform,20260721,24,True,adjudicated,1,0,0,1,0,0
+MY499_01867,1866,BBC News - 08:40 AM GMT,FirstReform,2024-04-15,Transcript,0,0,0,0,1,0,FirstReform,20260721,25,True,adjudicated,0,0,0,0,0,1
+MY499_03294,3293,UK seeks 'relationship' with China,FirstReform,2025-06-25,Newspaper,0,0,0,1,0,0,FirstReform,20260721,26,True,adjudicated,1,0,0,0,0,0
+MY499_02021,2020,Joins BBC News - 03:05 AM GMT,FirstReform,2024-04-16,Transcript,0,0,0,0,1,0,FirstReform,20260721,27,True,adjudicated,0,0,0,0,1,0
+MY499_02331,2330,"It took Bondi attacker just three minutes to stab 16 people, inquest hears",FirstReform,2024-11-12,Web Publication,0,0,0,0,0,0,FirstReform,20260721,28,False,auto_agreement,0,0,0,0,0,0
+MY499_02193,2192,Our leaders should not bend to China’s strong-arm tactics,FirstReform,2024-06-26,Newspaper; Web Publication,1,0,0,1,0,0,FirstReform,20260721,29,True,adjudicated,0,0,0,0,1,0
+MY499_02365,2364,Scotland can expect some challenges and opportunities after US election result,FirstReform,2024-11-14,Newspaper,0,0,0,0,0,0,FirstReform,20260721,30,False,auto_agreement,1,0,0,1,0,0
+MY499_03110,3109,US hoping for ‘handshake’ from China at London trade talks; takeover flurry in the City – as it happened,FirstReform,2025-06-09,Newspaper,0,0,0,0,0,0,FirstReform,20260721,31,False,auto_agreement,0,0,0,1,0,0
+MY499_02489,2488,Chinese PhD student studying in UK guilty of drugging and raping 10 women,FirstReform,2025-03-05,Web Publication,0,0,0,0,1,0,FirstReform,20260721,32,False,auto_agreement,0,0,0,0,1,0
+MY499_02429,2428,'Smart and charming' student exposed as serial sex beast who raped and drugged women,FirstReform,2025-03-05,Newspaper; Web Publication,0,0,0,0,1,1,FirstReform,20260721,33,True,adjudicated,0,0,0,0,1,0
+MY499_02661,2660,STUDENT DRUGGED & RAPED 10 WOMEN; Police desperate to find up to 50 more victims after he secretly filmed attacks,FirstReform,2025-03-06,Newspaper,0,0,0,0,1,0,FirstReform,20260721,34,True,adjudicated,0,0,0,0,1,0
+MY499_02261,2260,"Best Chinese restaurants in London, from JM Oriental to Min Jiang",FirstReform,2025-01-22,Web Publication,0,0,0,0,0,0,FirstReform,20260721,35,False,auto_agreement,0,0,0,0,0,1
+MY499_02960,2959,Joins BBC News - 01:05 AM GMT,FirstReform,2025-06-11,Transcript,0,0,0,0,0,0,FirstReform,20260721,36,True,adjudicated,0,0,0,1,0,0
+MY499_02784,2783,Joins BBC News - 02:15 AM GMT,FirstReform,2025-05-28,Transcript,0,0,0,0,0,0,FirstReform,20260721,37,True,adjudicated,0,0,0,0,0,0
+MY499_01944,1943,Breakfast - 07:11 AM GMT,FirstReform,2024-04-15,Transcript,0,0,0,0,0,0,FirstReform,20260721,38,True,adjudicated,0,0,0,0,0,0
+MY499_03457,3456,BBC News at Ten - 10:10 PM GMT,SecondReform,2025-11-04,Transcript,0,0,1,1,0,0,SecondReform,20260721,1,True,adjudicated,0,0,1,1,0,0
+MY499_03749,3748,Joins BBC News - 02:15 AM GMT,SecondReform,2026-01-28,Transcript,1,1,0,1,0,0,SecondReform,20260721,2,True,adjudicated,1,1,0,1,0,0
+MY499_03430,3429,Xi takes a leaf out of King Charles's playbook,SecondReform,2026-05-16,Newspaper,0,0,0,0,0,0,SecondReform,20260721,3,True,adjudicated,0,0,0,1,0,0
+MY499_03835,3834,China's largest spy castle is being built in London,SecondReform,2026-02-12,Newspaper,0,0,1,1,0,1,SecondReform,20260721,4,True,adjudicated,0,0,0,0,0,1
+MY499_03813,3812,Top UK universities increase their reliance on China for overseas recruitment,SecondReform,2026-01-27,Web Publication,1,1,0,1,0,0,SecondReform,20260721,5,False,auto_agreement,1,1,0,0,0,0
+MY499_03511,3510,Britain cannot afford a youth mobility scheme,SecondReform,2025-09-28,Newspaper; Web Publication,0,0,0,0,0,0,SecondReform,20260721,6,True,adjudicated,0,0,0,0,0,0
+MY499_03777,3776,Landlord to shift towards 'strongest' universities,SecondReform,2025-11-28,Newspaper,1,1,0,0,0,0,SecondReform,20260721,7,True,adjudicated,1,1,0,0,0,0
+MY499_03639,3638,"'That place that looks like a teddy bear on the left, that's Ireland'; Collaborations a good fit for Irish and Chinese companies",SecondReform,2025-11-28,Newspaper,0,0,0,0,0,0,SecondReform,20260721,8,True,adjudicated,0,0,0,0,0,1
+MY499_03792,3791,Oxford University students brave -20C for Chinese frozen river race,SecondReform,2026-01-14,Newspaper,0,0,0,1,0,1,SecondReform,20260721,9,False,auto_agreement,0,0,0,0,0,1
+MY499_03534,3533,China problem can’t be solved by crude labels,SecondReform,2025-10-27,Newspaper; Web Publication,0,0,0,0,0,0,SecondReform,20260721,10,True,adjudicated,0,0,0,1,0,0
+MY499_03683,3682,BBC World News - 08:40 AM GMT,SecondReform,2025-11-17,Transcript,0,0,0,0,0,0,SecondReform,20260721,11,True,adjudicated,0,0,0,1,0,0
+MY499_03846,3845,Going to university does still pay — if it’s the right one,SecondReform,2026-03-07,Web Publication,0,0,0,0,0,0,SecondReform,20260721,12,True,adjudicated,0,0,0,0,0,0
+MY499_03487,3486,BBC Radio 4 - 11:30 PM GMT,SecondReform,2025-10-08,Transcript,0,0,0,1,0,1,SecondReform,20260721,13,True,adjudicated,0,0,0,1,0,1
+MY499_03564,3563,HOME SECRETARY 'DISAPPOINTED' AT COLLAPSE OF CHINESE SPYING CASE,SecondReform,2025-10-05,Newswire,1,0,1,1,0,0,SecondReform,20260721,14,True,adjudicated,1,0,1,1,0,0
+MY499_03342,3341,House of Commons - 3:37 PM GMT,SecondReform,2026-05-01,Transcript,1,1,1,0,0,0,SecondReform,20260721,15,True,adjudicated,1,1,1,0,0,0

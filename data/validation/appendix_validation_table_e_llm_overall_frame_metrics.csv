@@ -1,0 +1,5 @@
+﻿Metric,Value
+Macro F1,0.826
+Micro F1,0.808
+Exact match accuracy,0.62
+Sample-averaged Jaccard,0.492

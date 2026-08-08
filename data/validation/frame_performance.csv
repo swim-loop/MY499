@@ -1,0 +1,7 @@
+﻿frame,human_positive_support,llm_positive_count,true_positive,false_positive,false_negative,true_negative,precision,recall,f1,accuracy,cohen_kappa
+Economic Contribution and University Dependence,31,31,28,3,3,66,0.9032258064516128,0.9032258064516128,0.9032258064516128,0.94,0.8597475455820477
+Migration and Visa Policy,12,15,12,3,0,85,0.8,1.0,0.8888888888888888,0.97,0.8717948717948718
+Research Risk and Foreign Influence,17,17,16,1,1,82,0.9411764705882352,0.9411764705882352,0.9411764705882352,0.98,0.929128277817151
+Geopolitics and UK-China Relations,33,31,20,11,13,56,0.6451612903225806,0.6060606060606061,0.625,0.76,0.4487827285254938
+Crime and Social Risk,17,16,14,2,3,81,0.875,0.8235294117647058,0.8484848484848485,0.95,0.818577648766328
+Student Welfare and Everyday Experience,20,20,15,5,5,75,0.75,0.75,0.75,0.9,0.6875
